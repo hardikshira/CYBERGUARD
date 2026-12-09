@@ -1,5 +1,3 @@
-# CYBERGUARD
-An offline C-based cybersecurity simulation and defensive learning system.
 # 🛡️ CYBERGUARD – Cybersecurity Simulator
 
 **An advanced, menu-driven cybersecurity simulation and defensive security learning system built using the C programming language.**
