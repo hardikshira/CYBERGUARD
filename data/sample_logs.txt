@@ -1,0 +1,6 @@
+[INFO] System started successfully.
+[WARNING] Multiple failed login attempts detected.
+[ERROR] Unauthorized access attempt.
+[INFO] User logged out successfully.
+[WARNING] Suspicious link detected.
+[INFO] Security scan completed.
