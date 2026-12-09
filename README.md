@@ -104,7 +104,31 @@ This project focuses on defensive security awareness and introduces users to bas
 - Caesar Cipher is a basic educational encryption demonstration, not suitable for protecting real data.
 - Log analysis is keyword-based and may produce false positives.
 - This application is an educational simulator. It does not perform real-world attacks or network scanning.
+## 📸 Application Screenshots
 
+### Main Dashboard
+![Dashboard](screenshots/01-dashboard.png)
+
+### Password Strength Analyzer
+![Password Analyzer](screenshots/02-password.png)
+
+### File Integrity Monitor
+![File Integrity](screenshots/03-integrity.png)
+
+### Encryption Learning Lab
+![Encryption](screenshots/04-encryption.png)
+
+### Security Log Analyzer
+![Log Analyzer](screenshots/05-log-analysis.png)
+
+### Phishing Awareness Quiz
+![Phishing Quiz](screenshots/06-phishing.png)
+
+### Defensive Security Checklist
+![Checklist](screenshots/07-checklist.png)
+
+### Activity History
+![Activity History](screenshots/08-history.png)
 ## 👨‍💻 Developer
 
 **Developed by:** Hardik singh
